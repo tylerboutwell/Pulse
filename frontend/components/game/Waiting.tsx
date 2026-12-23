@@ -15,7 +15,7 @@ export default function Waiting({ game }: WaitingProps) {
     const [loadingPlayers, setLoadingPlayers] = useState(true);
     const [playerId, setPlayerId] = useState<number | null>(null)
     const router = useRouter();
-    const [error, setError] = useState<string | null>(null);=
+    const [error, setError] = useState<string | null>(null);
     const [copiedLink, setCopiedLink] = useState(false);
     const [startingGame, setStartingGame] = useState(false);
 
